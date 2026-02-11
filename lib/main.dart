@@ -40,7 +40,7 @@ class _DownloadPageState extends State<DownloadPage> {
   double progress = 0.0;
 
   // 🔴 CHANGE THIS TO YOUR PC Wi-Fi IP
-  final String baseUrl = "http://192.168.0.189:8000";
+  final String baseUrl = "https://fastapi-yt.onrender.com";
 
   @override
   void dispose() {
